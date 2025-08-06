@@ -1,0 +1,47 @@
+h1{
+  font-size: 80px;
+  text-align:center;
+  background-color:#165542;
+}
+h3{
+  color:black;
+  text-align: center;}
+
+#textcar{
+  text-align:left;
+}
+#img {
+  width:50%;
+  border: 1px solid white;
+  display:block;
+  margin-left: 25% ;
+  margin-right: 25% ;  
+}
+#txt{
+  text-align:left;
+}
+ul{
+  font-size:20px;
+}
+ul,h2,h3{ 
+  color:#2a2b2;
+}
+
+html{
+  background-image:
+url("https://uploads.spiritfanfiction.com/historias/capitulos/202304/izuku-midoriya--aquele-que-odeia-os-supers-24826873-240420232341.png");
+    background-repeat: no-repeat;
+       background-size:cover;
+}
+footer{
+  text-align: right;
+  display: block;
+  padding: 15px;
+  color:white;
+  font-style:italic;
+  font-size:10px;
+  background:#165542;
+  
+}
+
+
